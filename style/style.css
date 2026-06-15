@@ -1,0 +1,141 @@
+@font-face {
+    font-family: Roboto;
+    src: url(../fonts/Roboto-Regular.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: Roboto;
+}
+header{
+    background-color: #000000;
+    padding: 12px 100px;
+    display: flex;
+    gap: 168px;
+    align-items: center;
+}
+h1{
+    width: 70px;
+    height: 70px;
+}
+h1 img{
+    width: 100%;
+}
+header a{
+    color: #ffffff;
+}
+header ul{
+    display: flex;
+    gap: 20px;
+    font-size: 18px;
+}
+.index{
+    padding: 51px 155px 100px 109px;
+}
+.index h2{
+    font-size: 24px;
+    margin-bottom: 51px;
+}
+.musicCont{
+    width: 300px;
+}
+.musicCont article{
+    width: 100%;
+    height: 244px;
+    border: 1px solid #000000;
+    padding: 145px 12px 0 12px;
+    overflow: hidden;
+    margin-bottom: 9px;
+    background-image: url(../img/music.png);
+    background-repeat: repeat-x;
+    background-size: 25%;
+    background-position-y: 57px;
+    position: relative;
+}
+.musicCont h3{
+    font-size: 18px;
+}
+.musicCont p{
+    font-size: 14px;
+    margin-top: 13px;
+}
+.musicCont a{
+    color: #000000;
+    font-size: 12px;
+}
+.musicCont .like{
+    width: 50px;
+    height: 50px;
+    background-image: url(../img/shavilike.png);
+    position: absolute;
+    top:-3px;
+    right: 0;
+}
+.musicContParent{
+    display: flex;
+    gap: 138px;
+    margin-bottom: 51px;
+}
+.musicContParent.pirveli{
+    margin-bottom: 22px;
+}
+footer{
+    background-color: #000000;
+    padding: 37px 0 17px 0;
+    text-align: center;
+    color: #ffffff  ;
+}
+footer a{
+    color: #ffffff;
+}
+ul{
+    margin:28px 0 50px 0;
+}
+footer img{
+    width: 150px
+}
+
+/* *********************
+
+playlist.html 
+
+*S *T *A *R *T
+
+********************* */
+
+.playlist section{
+    padding: 18px 36px 21px 30px;
+}
+.playlist a{
+    color: #000000;
+}
+.playlist h2{
+    margin-bottom:  51px ;
+}
+.playlist li{
+    margin-bottom: 8px;
+}
+.sectionParent{ 
+    display: flex;
+    gap: 157px;
+}
+.sectionParent.sectionParent2{
+    gap: 44px;
+    justify-items: 
+}
+.sounds{
+    width: 287px;
+    height: 65px;
+    background-image: url(../img/music.png);
+    background-size: 25%;
+    margin: 46px auto 100px auto;
+}
+h3{
+    font-size: 36px;
+    text-align: center;
+    font-weight: 400;
+    margin: 107px 0 143px 0;
+}
